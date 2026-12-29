@@ -1,4 +1,4 @@
-const STATIC_CACHE = "portfolio-static-v16";
+const STATIC_CACHE = "portfolio-static-v17";
 const RUNTIME_CACHE = "portfolio-runtime-v1";
 const IMAGE_CACHE = "portfolio-images-v1";
 const PDF_CACHE = "portfolio-pdfs-v1";
